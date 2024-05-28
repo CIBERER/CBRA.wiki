@@ -1,5 +1,3 @@
-# Pipeline Implementation Guidelines
-
 This guideline outlines the agreed-upon criteria to be followed during the development of CIBERER
 pipelines for genomic analyses.
 
