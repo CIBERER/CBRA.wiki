@@ -5,7 +5,7 @@ Welcome to the GdTBioinfo-nf-snvs wiki!
   - [Where to Start?](#where-to-start)
 - [How to Contribute](#how-to-contribute)
   - [Guide for Collaborative GitHub Contribution](#guide-for-collaborative-github-contribution)
-- [Implement New Module nf-core Guide](#implement-new-module-nf-core-guide)
+- [Implement New Module Guide](#implement-new-module-guide)
 - [Pipeline Implementation Guidelines](#Pipeline-Implementation-Guidelines)
 
 
@@ -24,7 +24,7 @@ Welcome to the GdTBioinfo-nf-snvs wiki!
 - Detailed instructions for forking the repository, creating branches, and submitting pull requests.
 - Best practices for collaboration.
 
-## [[Implement New Module nf-core Guide|New-modules]]
+## [[Implement New Module Guide|New-modules]]
 - Step-by-step guide on how to implement a new module using the nf-core framework.
 
 ## [[Pipeline Implementation Guidelines|Pipeline-Implementation-Guidelines]]
