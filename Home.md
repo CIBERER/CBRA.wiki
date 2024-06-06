@@ -26,7 +26,6 @@ Welcome to the GdTBioinfo-nf-snvs wiki!
 
 ## [[Implement New Module nf-core Guide|New-modules]]
 - Step-by-step guide on how to implement a new module using the nf-core framework.
-- Guidelines on testing, documentation, and submission of new modules.
 
 ## [[Pipeline Implementation Guidelines|Pipeline-Implementation-Guidelines]]
 - Standard practices and conventions for pipeline development within the project.
