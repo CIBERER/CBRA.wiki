@@ -1,6 +1,5 @@
 Welcome to the GdTBioinfo-nf-snvs wiki!
 
-## Table of Contents
 - [Contribution Guide](#contribution-guide)
   - [How to Participate?](#how-to-participate)
   - [Where to Start?](#where-to-start)
