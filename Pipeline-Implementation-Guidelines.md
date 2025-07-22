@@ -4,7 +4,7 @@ pipelines for genomic analyses.
 ## Inputs
 - The preferred format for passing inputs to the pipeline will be a TSV file containing specific experiment information. This file will include paths to source files (e.g., *fastq* or *bam*), sample and/or individual identifiers, batch information, etc.
 - Other necessary files for the pipeline (e.g., reference files) will be passed as arguments.
-- Input validation will be implemented using the nf-validation plugin. This plugin will be applied to ensure that the arguments are the correct file type and to internally validate the TSV file.
+- Input validation will be implemented using the nf-schema plugin. This plugin will be applied to ensure that the arguments are the correct file type and to internally validate the TSV file.
 - By default, pipelines will run from start to finish. However, pipelines will allow for the selection of steps to execute:
   - An argument (`--steps`) will be included to decide which steps to execute. This argument will take a comma-separated string of steps to perform. Exact matches between the steps included in the argument and the available options will be required.
   - Additionally, input TSV validation will allow starting the pipeline from different points, accommodating variations such as starting with a *fastq* or a *bam* file.
